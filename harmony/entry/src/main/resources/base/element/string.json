@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "BoringGame"
+    },
+    {
+      "name": "module_desc",
+      "value": "3D 摇骰子鸿蒙平板封装"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "BoringGame Entry Ability"
+    }
+  ]
+}
